@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<product version="1.7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.bom.gov.au/schema/v1.7/product.xsd">
+    <amoc>
+        <source>
+            <sender>Australian Government Bureau of Meteorology</sender>
+            <region>South Australia</region>
+            <office>SARO</office>
+            <copyright>http://www.bom.gov.au/other/copyright.shtml</copyright>
+            <disclaimer>http://www.bom.gov.au/other/disclaimer.shtml</disclaimer>
+        </source>
+        <identifier>IDS10033</identifier>
+        <issue-time-utc>2026-12-08T06:47:53Z</issue-time-utc>
+        <issue-time-local tz="CDT">2026-12-08T17:17:53+10:30</issue-time-local>
+        <sent-time>2026-12-08T06:47:53Z</sent-time>
+        <expiry-time>2026-12-08T21:47:53Z</expiry-time>
+        <validity-bgn-time-local tz="CDT">2026-12-08T17:00:00+10:30</validity-bgn-time-local>
+        <validity-end-time-local tz="CDT">2026-12-12T23:59:59+10:30</validity-end-time-local>
+        <next-routine-issue-time-utc>2026-12-08T17:30:00Z</next-routine-issue-time-utc>
+        <next-routine-issue-time-local tz="CDT">2026-12-09T04:00:00+10:30</next-routine-issue-time-local>
+        <status>O</status>
+        <service>WSP</service>
+        <sub-service>FST</sub-service>
+        <product-type>F</product-type>
+        <phase>UPD</phase>
+    </amoc>
+    <forecast>
+        <area aac="SA_FA001" description="South Australia" type="region">
+            <forecast-period start-time-local="2026-12-08T17:17:53+10:30" end-time-local="2026-12-08T17:17:53+10:30" start-time-utc="2026-12-08T06:47:53Z" end-time-utc="2026-12-08T06:47:53Z">
+                <text type="synoptic_situation">A ridge of high pressure extends across SA. A high will move into the Bight late Wednesday then slowly move east later in the week as a broad trough begins to move east over WA.</text>
+                <text type="warning_summary_footer">For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.</text>
+                <text type="product_footer">* Calls to 1300 numbers cost around 27.5c incl. GST, higher from mobiles or public phones.</text>
+            </forecast-period>
+            <forecast-period index="1" start-time-local="2026-12-09T00:00:00+10:30" end-time-local="2026-12-10T00:00:00+10:30" start-time-utc="2026-12-08T13:30:00Z" end-time-utc="2026-12-09T13:30:00Z">
+                <text type="forecast">A light shower or two near southeastern coasts. Dry elsewhere. Maximum temperatures below average in the south but above average in the north. Southwest to southeasterly winds, fresh at times during the day.</text>
+            </forecast-period>
+            <forecast-period index="0" start-time-local="2026-12-08T17:00:00+10:30" end-time-local="2026-12-09T00:00:00+10:30" start-time-utc="2026-12-08T06:30:00Z" end-time-utc="2026-12-08T13:30:00Z">
+                <text type="forecast">The chance of a thunderstorm in the far northwest and far northeast this evening. Dry elsewhere. South to southeasterly winds, fresh at times near the coast and far northeast.</text>
+            </forecast-period>
+            <forecast-period index="2" start-time-local="2026-12-10T00:00:00+10:30" end-time-local="2026-12-11T00:00:00+10:30" start-time-utc="2026-12-09T13:30:00Z" end-time-utc="2026-12-10T13:30:00Z">
+                <text type="forecast">Dry. Maximum temperatures above average in the far west but below average in the east. South to southeasterly winds, fresh at times near western coasts.</text>
+            </forecast-period>
+            <forecast-period index="3" start-time-local="2026-12-11T00:00:00+10:30" end-time-local="2026-12-12T00:00:00+10:30" start-time-utc="2026-12-10T13:30:00Z" end-time-utc="2026-12-11T13:30:00Z">
+                <text type="forecast">Dry apart from the chance of a shower or thunderstorm in the far northwest during the afternoon and evening. Maximum temperatures above to well above average. Northeast to northwesterly winds, fresh at times in the north.</text>
+            </forecast-period>
+            <forecast-period index="4" start-time-local="2026-12-12T00:00:00+10:30" end-time-local="2026-12-13T00:00:00+10:30" start-time-utc="2026-12-11T13:30:00Z" end-time-utc="2026-12-12T13:30:00Z">
+                <text type="forecast">
+                    <p>Dry apart from the chance of a shower or thunderstorm in the far northwest during the afternoon and evening. Isolated showers developing about the southern agricultural areas later in the day. Maximum temperatures above to well above average. Northeast to northwesterly winds, fresh at times in the north, tending south to southeasterly in the far west during the afternoon.</p>
+                    <p/>
+                    <p>Cumulative rainfall totals to the end of Saturday: generally less than 2 mm in the southern agricultural area and in the far northwest, with a chance of 5 to 15 mm with thunderstorms in the far northwest.</p>
+                </text>
+            </forecast-period>
+        </area>
+    </forecast>
+</product>
