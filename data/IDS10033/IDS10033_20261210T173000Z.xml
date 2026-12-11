@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<product version="1.7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.bom.gov.au/schema/v1.7/product.xsd">
+    <amoc>
+        <source>
+            <sender>Australian Government Bureau of Meteorology</sender>
+            <region>South Australia</region>
+            <office>SARO</office>
+            <copyright>http://www.bom.gov.au/other/copyright.shtml</copyright>
+            <disclaimer>http://www.bom.gov.au/other/disclaimer.shtml</disclaimer>
+        </source>
+        <identifier>IDS10033</identifier>
+        <issue-time-utc>2026-12-10T17:30:00Z</issue-time-utc>
+        <issue-time-local tz="CDT">2026-12-11T04:00:00+10:30</issue-time-local>
+        <sent-time>2026-12-10T17:30:23Z</sent-time>
+        <expiry-time>2026-12-11T08:30:00Z</expiry-time>
+        <validity-bgn-time-local tz="CDT">2026-12-11T04:00:23+10:30</validity-bgn-time-local>
+        <validity-end-time-local tz="CDT">2026-12-14T23:59:59+10:30</validity-end-time-local>
+        <next-routine-issue-time-utc>2026-12-11T05:30:00Z</next-routine-issue-time-utc>
+        <next-routine-issue-time-local tz="CDT">2026-12-11T16:00:00+10:30</next-routine-issue-time-local>
+        <status>O</status>
+        <service>WSP</service>
+        <sub-service>FST</sub-service>
+        <product-type>F</product-type>
+        <phase>NEW</phase>
+    </amoc>
+    <forecast>
+        <area aac="SA_FA001" description="South Australia" type="region">
+            <forecast-period start-time-local="2026-12-11T04:00:23+10:30" end-time-local="2026-12-11T04:00:23+10:30" start-time-utc="2026-12-10T17:30:23Z" end-time-utc="2026-12-10T17:30:23Z">
+                <text type="synoptic_situation">A ridge of high pressure extends across SA from a high pressure system centred south of the Bight. The high will move eastwards today to be centred over the Tasman Sea late in the day. A broad trough will move across SA from the west over the weekend then another high will become established over the Bight early next week.</text>
+                <text type="warning_summary_footer">For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.</text>
+                <text type="product_footer">* Calls to 1300 numbers cost around 27.5c incl. GST, higher from mobiles or public phones.</text>
+            </forecast-period>
+            <forecast-period index="0" start-time-local="2026-12-11T05:00:00+10:30" end-time-local="2026-12-12T00:00:00+10:30" start-time-utc="2026-12-10T18:30:00Z" end-time-utc="2026-12-11T13:30:00Z">
+                <text type="forecast">Possible early morning fog patches about the southeast. Dry apart from isolated showers and possible thunderstorms in the far northwest late afternoon and evening. Maximum temperatures above to well above average. Northeast to northwesterly winds, fresh at times in the north. Afternoon sea breezes near the coast.</text>
+            </forecast-period>
+            <forecast-period index="1" start-time-local="2026-12-12T00:00:00+10:30" end-time-local="2026-12-13T00:00:00+10:30" start-time-utc="2026-12-11T13:30:00Z" end-time-utc="2026-12-12T13:30:00Z">
+                <text type="forecast">Dry apart from isolated showers and possible thunderstorms in the northwest and near southern coasts, most likely during the afternoon and evening. Maximum temperatures well above average. Northeast to northwesterly winds, fresh at times in the north, turning south to southeasterly in the south and far west during the afternoon and evening.</text>
+            </forecast-period>
+            <forecast-period index="2" start-time-local="2026-12-13T00:00:00+10:30" end-time-local="2026-12-14T00:00:00+10:30" start-time-utc="2026-12-12T13:30:00Z" end-time-utc="2026-12-13T13:30:00Z">
+                <text type="forecast">Isolated showers and possible thunderstorms in the south and west, becoming more likely during the afternoon and extending to central parts. Maximum temperatures above average to well above average. Northeast to northwesterly winds freshening ahead of a gusty southwest to southeasterly change across the west and south, moving northeastwards during the day.</text>
+            </forecast-period>
+            <forecast-period index="3" start-time-local="2026-12-14T00:00:00+10:30" end-time-local="2026-12-15T00:00:00+10:30" start-time-utc="2026-12-13T13:30:00Z" end-time-utc="2026-12-14T13:30:00Z">
+                <text type="forecast">
+                    <p>Light morning showers about the northern agricultural area. Showers and the chance of a thunderstorm in the north. The chance of an afternoon thunderstorm about the Flinders and Mid North districts. Maximum temperatures near to above average. Northeast to northerly winds about the far northeast, otherwise south to southeasterly, fresh at times near the coast.</p>
+                    <p/>
+                    <p/>
+                    <p>Cumulative rainfall totals to the end of Monday: generally less than 2 mm in the west, south and far northeast, but local falls of 2 to 5 mm are likely. Totals of 5 to 15 mm are possible with thunderstorms, mainly about the northwest.</p>
+                </text>
+            </forecast-period>
+        </area>
+    </forecast>
+</product>
