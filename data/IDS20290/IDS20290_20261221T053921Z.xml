@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<product version="1.7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.bom.gov.au/schema/v1.7/product.xsd">
+    <amoc>
+        <source>
+            <sender>Australian Government Bureau of Meteorology</sender>
+            <region>South Australia</region>
+            <office>SARO</office>
+            <copyright>http://www.bom.gov.au/other/copyright.shtml</copyright>
+            <disclaimer>http://www.bom.gov.au/other/disclaimer.shtml</disclaimer>
+        </source>
+        <identifier>IDS20290</identifier>
+        <issue-time-utc>2026-12-21T05:39:21Z</issue-time-utc>
+        <issue-time-local tz="CDT">2026-12-21T16:09:21+10:30</issue-time-local>
+        <sent-time>2026-12-21T05:39:21Z</sent-time>
+        <expiry-time>2026-12-22T13:30:00Z</expiry-time>
+        <validity-bgn-time-local tz="CDT">2026-12-22T00:00:00+10:30</validity-bgn-time-local>
+        <validity-end-time-local tz="CDT">2026-12-22T23:59:59+10:30</validity-end-time-local>
+        <next-routine-issue-time-utc>2026-12-21T20:30:00Z</next-routine-issue-time-utc>
+        <next-routine-issue-time-local tz="CDT">2026-12-22T07:00:00+10:30</next-routine-issue-time-local>
+        <status>O</status>
+        <service>WSF</service>
+        <sub-service>WFW</sub-service>
+        <product-type>W</product-type>
+        <phase>NEW</phase>
+    </amoc>
+    <warning>
+        <warning-info>
+            <text type="warning_title">Fire Weather Warning</text>
+            <text type="warning_area_summary">North West Pastoral, North East Pastoral, West Coast, Eastern Eyre Peninsula, Lower Eyre Peninsula, Flinders, Mid North, Mount Lofty Ranges, Yorke Peninsula, Kangaroo Island, Riverland, Murraylands, Upper South East and Lower South East fire weather districts</text>
+            <text type="warning_advice">
+                <p>The Country Fire Service advises you to:</p>
+                <p>Action your Bushfire Survival Plan now.</p>
+                <p>Monitor the fire and weather situation through your local radio station, www.cfs.sa.gov.au, and www.bom.gov.au.</p>
+                <p>Call 000 (Triple Zero) in an emergency.</p>
+            </text>
+            <text type="warning_next_issue">The next warning will be issued by 7:00 am CDT Tuesday.</text>
+        </warning-info>
+        <!---->
+        <!--locale[SA_EV001, allow-output=yes]-->
+        <!--hazards-exist="yes" non-warning-info-elements-exist="yes"-->
+        <area aac="SA_FA001" description="South Australia" type="region">
+            <!--===================-->
+            <!--NON-HAZARD ELEMENTS-->
+            <!--===================-->
+            <!--locale[SA_EV001]/period[variable]-->
+            <!--non-warning-info-elements-exist='yes'-->
+            <forecast-period start-time-local="2026-12-22T00:00:00+10:30" end-time-local="2026-12-23T00:00:00+10:30" start-time-utc="2026-12-21T13:30:00Z" end-time-utc="2026-12-22T13:30:00Z">
+                <text type="information">For information on preparing for bushfires go to www.cfs.sa.gov.au.</text>
+                <text type="synoptic_situation">Fresh to strong winds combined with very hot and dry conditions will lead to elevated fire dangers on Tuesday. Winds will tend fresh to strong north to northwesterly with a sharp southwesterly change moving through the state during the day. Thunderstorms expected over much of the state with the risk that some storms may be severe, please keep up to date with any thunderstorm warnings issued. There is also the additional risk of high based thunderstorms with dry lightning, as well as blowing dust, mostly ahead of the change.</text>
+            </forecast-period>
+            <!--===============-->
+            <!--HAZARD ELEMENTS-->
+            <!--===============-->
+            <!--locale[SA_EV001]/period[day1]-->
+            <forecast-period index="1" start-time-local="2026-12-22T00:00:00+10:30" end-time-local="2026-12-23T00:00:00+10:30" start-time-utc="2026-12-21T13:30:00Z" end-time-utc="2026-12-22T13:30:00Z">
+                <hazard index="1" parent-aac="SA_EV001" phase="NEW" type="FWW" severity="CAT" urgency="UNK" certainty="UNK">
+                    <area-list>
+                        <area aac="SA_FW011" phase="NEW" description="Eastern Eyre Peninsula" type="fire-district"/>
+                        <area aac="SA_FW012" phase="NEW" description="Lower Eyre Peninsula" type="fire-district"/>
+                        <area aac="SA_FW002" phase="NEW" description="Yorke Peninsula" type="fire-district"/>
+                    </area-list>
+                    <priority>W</priority>
+                    <text type="warning_phenomena">Catastrophic Fire Danger</text>
+                    <text type="warning_areas">Eastern Eyre Peninsula, Lower Eyre Peninsula and Yorke Peninsula</text>
+                    <text type="warning_for">is forecast for the following fire weather districts:</text>
+                </hazard>
+                <hazard index="2" parent-aac="SA_EV001" phase="NEW" type="FWW" severity="EXT" urgency="UNK" certainty="UNK">
+                    <area-list>
+                        <area aac="SA_FW013" phase="NEW" description="North West Pastoral" type="fire-district"/>
+                        <area aac="SA_FW014" phase="NEW" description="North East Pastoral" type="fire-district"/>
+                        <area aac="SA_FW010" phase="NEW" description="West Coast" type="fire-district"/>
+                        <area aac="SA_FW009" phase="NEW" description="Flinders" type="fire-district"/>
+                        <area aac="SA_FW008" phase="NEW" description="Mid North" type="fire-district"/>
+                        <area aac="SA_FW015" phase="NEW" description="Mount Lofty Ranges" type="fire-district"/>
+                        <area aac="SA_FW003" phase="NEW" description="Kangaroo Island" type="fire-district"/>
+                        <area aac="SA_FW006" phase="NEW" description="Riverland" type="fire-district"/>
+                        <area aac="SA_FW007" phase="NEW" description="Murraylands" type="fire-district"/>
+                        <area aac="SA_FW004" phase="NEW" description="Upper South East" type="fire-district"/>
+                        <area aac="SA_FW005" phase="NEW" description="Lower South East" type="fire-district"/>
+                    </area-list>
+                    <priority>W</priority>
+                    <text type="warning_phenomena">Extreme Fire Danger</text>
+                    <text type="warning_areas">North West Pastoral, North East Pastoral, West Coast, Flinders, Mid North, Mount Lofty Ranges, Kangaroo Island, Riverland, Murraylands, Upper South East and Lower South East</text>
+                    <text type="warning_for">is forecast for the following fire weather districts:</text>
+                </hazard>
+            </forecast-period>
+        </area>
+    </warning>
+</product>
