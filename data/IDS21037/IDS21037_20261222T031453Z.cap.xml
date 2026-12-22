@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>AusBoM-IDS21037-2026-12-22T03:14:53+00:00</identifier>
+    <sender>CAP.Message@bom.gov.au</sender>
+    <sent>2026-12-22T03:14:53+00:00</sent>
+    <status>Actual</status>
+    <msgType>Cancel</msgType>
+    <scope>Public</scope>
+    <code>urn:oasis:names:tc:emergency:cap:1.2:profile:CAP-AU:1.0</code>
+    <references>CAP.Message@bom.gov.au,AusBoM-IDS21037-2026-12-21T21:38:17+00:00,2026-12-21T21:38:17+00:00</references>
+    <info>
+        <language>en-AU</language>
+        <category>Met</category>
+        <event>Weather</event>
+        <urgency>Unknown</urgency>
+        <severity>Minor</severity>
+        <certainty>Unknown</certainty>
+        <eventCode>
+            <valueName>https://govshare.gov.au/xmlui/handle/10772/6495</valueName>
+            <value>weather</value>
+        </eventCode>
+        <effective>2026-12-22T03:14:47+00:00</effective>
+        <expires>2026-12-22T06:30:00+00:00</expires>
+        <senderName>Australian Government Bureau of Meteorology</senderName>
+        <headline>Cancellation of Severe Weather Warning for Eastern Eyre Peninsula, Lower Eyre Peninsula, Yorke Peninsula and Mount Lofty Ranges forecast districts</headline>
+        <description>
+          This warning is now cancelled.
+           
+          Severe weather is no longer occurring over southern parts of the state. The immediate threat of widespread severe weather has passed, and the situation will continue to be closely monitored.
+           
+          There remains a risk of severe thunderstorms over the state throughout the afternoon and into the evening. A separate Severe Thunderstorm Warning will be issued, if required.
+        </description>
+        <instruction>The State Emergency Service advises that people should:
+* Keep clear of fallen power lines;
+* Beware of fallen trees or debris on the road.
+* Don't drive, ride or walk through flood water.
+* Keep clear of creeks and storm drains.
+
+</instruction>
+        <web>http://www.bom.gov.au/australia/warnings</web>
+        <contact>http://www.bom.gov.au/inside/contacts.shtml</contact>
+        <area>
+            <areaDesc>South Australia: Mount Lofty Ranges, Lower Eyre Peninsula, Eastern Eyre Peninsula and Yorke Peninsula</areaDesc>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW011</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW012</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW002</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW015</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

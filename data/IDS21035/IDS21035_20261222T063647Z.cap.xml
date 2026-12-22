@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>AusBoM-IDS21035-2026-12-22T06:36:47+00:00</identifier>
+    <sender>CAP.Message@bom.gov.au</sender>
+    <sent>2026-12-22T06:36:47+00:00</sent>
+    <status>Actual</status>
+    <msgType>Cancel</msgType>
+    <scope>Public</scope>
+    <code>urn:oasis:names:tc:emergency:cap:1.2:profile:CAP-AU:1.0</code>
+    <info>
+        <language>en-AU</language>
+        <category>Met</category>
+        <event>Thunderstorm</event>
+        <urgency>Unknown</urgency>
+        <severity>Minor</severity>
+        <certainty>Unknown</certainty>
+        <eventCode>
+            <valueName>https://govshare.gov.au/xmlui/handle/10772/6495</valueName>
+            <value>thunderstorm</value>
+        </eventCode>
+        <effective>2026-12-22T06:36:46+00:00</effective>
+        <expires>2026-12-22T07:36:46+00:00</expires>
+        <senderName>Australian Government Bureau of Meteorology</senderName>
+        <headline>Cancellation of Severe Thunderstorm Warning for Adelaide, Onkaparinga, Yankalilla, Victor Harbour and Western Alexandrina</headline>
+        <description>
+          Severe thunderstorms are no longer affecting the Adelaide Region. This warning is now cancelled.
+           
+          
+          94 km/h wind gust was recorded at Hindmarsh Island at 4:16pm
+          98 km/h wind gust was recorded at Edinburgh at 3:32pm
+        </description>
+        <instruction>The State Emergency Service advises that people should:
+* Keep clear of fallen power lines.
+* Beware of fallen trees or debris on the road.
+* Don't drive, ride or walk through flood water.
+* Keep clear of creeks and storm drains.
+
+</instruction>
+        <web>http://www.bom.gov.au/australia/warnings</web>
+        <contact>http://www.bom.gov.au/inside/contacts.shtml</contact>
+        <area>
+            <areaDesc>South Australia: Onkaparinga, Yankalilla, Victor Harbor, Adelaide and Western Alexandrina</areaDesc>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_ME004</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_ME010</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_ME011</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_ME012</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_ME013</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

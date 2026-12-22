@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<amoc version="1.7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.bom.gov.au/schema/v1.7/amoc.xsd">
+    <source>
+        <sender>Australian Government Bureau of Meteorology</sender>
+        <region>South Australia</region>
+        <office>SARO</office>
+        <copyright>http://www.bom.gov.au/other/copyright.shtml</copyright>
+        <disclaimer>http://www.bom.gov.au/other/disclaimer.shtml</disclaimer>
+    </source>
+    <identifier>IDS21033</identifier>
+    <issue-time-utc>2026-12-22T08:11:27Z</issue-time-utc>
+    <issue-time-local tz="CDT">2026-12-22T18:41:27+10:30</issue-time-local>
+    <sent-time>2026-12-22T08:11:27Z</sent-time>
+    <expiry-time>2026-12-22T11:11:21Z</expiry-time>
+    <validity-bgn-time-local tz="CDT">2026-12-22T18:41:21+10:30</validity-bgn-time-local>
+    <validity-end-time-local tz="CDT">2026-12-22T21:41:20+10:30</validity-end-time-local>
+    <status>O</status>
+    <service>WSW</service>
+    <sub-service>WST</sub-service>
+    <product-type>W</product-type>
+    <phase>CAN</phase>
+    <hazard index="1" parent-aac="SA_EV001" phase="CAN" type="STW" severity="CAN" urgency="UNK" certainty="UNK" start-time-utc="2026-12-22T08:11:21Z" end-time-utc="2026-12-22T11:11:21Z">
+        <area-list>
+            <area aac="SA_PW013" phase="CAN" description="North West Pastoral" type="public-district"/>
+            <area aac="SA_PW014" phase="CAN" description="North East Pastoral" type="public-district"/>
+            <area aac="SA_PW011" phase="CAN" description="Eastern Eyre Peninsula" type="public-district"/>
+            <area aac="SA_PW009" phase="CAN" description="Flinders" type="public-district"/>
+            <area aac="SA_PW008" phase="CAN" description="Mid North" type="public-district"/>
+            <area aac="SA_PW002" phase="CAN" description="Yorke Peninsula" type="public-district"/>
+            <area aac="SA_PW006" phase="CAN" description="Riverland" type="public-district"/>
+            <area aac="SA_PW007" phase="CAN" description="Murraylands" type="public-district"/>
+        </area-list>
+        <priority>W</priority>
+        <headline>Cancellation of Severe Thunderstorm Warning for North West Pastoral, North East Pastoral, Eastern Eyre Peninsula, Flinders, Mid North, Yorke Peninsula, Riverland and Murraylands forecast districts</headline>
+    </hazard>
+</amoc>
