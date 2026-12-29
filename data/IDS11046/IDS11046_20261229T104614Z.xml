@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<product version="1.7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.bom.gov.au/schema/v1.7/product.xsd">
+    <amoc>
+        <source>
+            <sender>Australian Government Bureau of Meteorology</sender>
+            <region>South Australia</region>
+            <office>SARO</office>
+            <copyright>http://www.bom.gov.au/other/copyright.shtml</copyright>
+            <disclaimer>http://www.bom.gov.au/other/disclaimer.shtml</disclaimer>
+        </source>
+        <identifier>IDS11046</identifier>
+        <issue-time-utc>2026-12-29T10:46:14Z</issue-time-utc>
+        <issue-time-local tz="CDT">2026-12-29T21:16:14+10:30</issue-time-local>
+        <sent-time>2026-12-29T10:46:14Z</sent-time>
+        <expiry-time>2026-12-30T10:46:14Z</expiry-time>
+        <validity-bgn-time-local tz="CDT">2026-12-29T06:00:00+10:30</validity-bgn-time-local>
+        <validity-end-time-local tz="CDT">2027-01-02T23:59:59+10:30</validity-end-time-local>
+        <next-routine-issue-time-utc>2026-12-29T17:40:00Z</next-routine-issue-time-utc>
+        <next-routine-issue-time-local tz="CDT">2026-12-30T04:10:00+10:30</next-routine-issue-time-local>
+        <status>O</status>
+        <service>WSP</service>
+        <sub-service>FDS</sub-service>
+        <product-type>F</product-type>
+        <phase>NEW</phase>
+    </amoc>
+    <forecast>
+        <area aac="SA_FA001" description="South Australia" type="region">
+            <forecast-period start-time-local="2026-12-29T21:16:15+10:30" end-time-local="2026-12-29T21:16:15+10:30" start-time-utc="2026-12-29T10:46:15Z" end-time-utc="2026-12-29T10:46:15Z">
+                <text type="warning_summary_footer">For latest warnings go to www.bom.gov.au, subscribe to RSS feeds, call 1300 659 210* or listen for warnings on relevant TV and radio broadcasts.</text>
+                <text type="synoptic_situation">A vigorous cold front about the northeast will clear the state during the evening as a ridge extending from a high southwest of WA will then establish across SA, persisting throughout the week as the high drifts east into the Bight. A series of weak fronts clip the southeast embedded in the southwesterly flow around the high Wednesday to Friday.</text>
+                <text type="product_footer">* Calls to 1300 numbers cost around 27.5c incl. GST, higher from mobiles or public phones.</text>
+            </forecast-period>
+        </area>
+        <area aac="SA_PW006" description="Riverland" type="public-district" parent-aac="SA_FA001">
+            <warning-summary type="fire_weather_warning" start-time-local="2026-12-29T06:00:00+10:30" end-time-local="2026-12-30T00:00:00+10:30" start-time-utc="2026-12-28T19:30:00Z" end-time-utc="2026-12-29T13:30:00Z">Fire Weather Warning for the Riverland fire weather district for Tuesday</warning-summary>
+            <forecast-period index="0" start-time-local="2026-12-29T21:00:00+10:30" end-time-local="2026-12-30T00:00:00+10:30" start-time-utc="2026-12-29T10:30:00Z" end-time-utc="2026-12-29T13:30:00Z">
+                <text type="forecast">Mostly clear. Patchy smoke haze, mainly near the eastern border. Winds southwesterly 25 to 35 km/h.</text>
+            </forecast-period>
+            <forecast-period index="1" start-time-local="2026-12-30T00:00:00+10:30" end-time-local="2026-12-31T00:00:00+10:30" start-time-utc="2026-12-29T13:30:00Z" end-time-utc="2026-12-30T13:30:00Z">
+                <text type="forecast">Partly cloudy. Patchy smoke haze near the eastern border in the early morning. Winds southwesterly 20 to 30 km/h. Overnight temperatures falling to around 12 with daytime temperatures reaching the low to mid 20s.</text>
+                <text type="fire_danger">High</text>
+                <text type="uv_alert">Sun protection 8:40am to 5:30pm, UV Index predicted to reach 13 [Extreme]</text>
+            </forecast-period>
+            <forecast-period index="2" start-time-local="2026-12-31T00:00:00+10:30" end-time-local="2027-01-01T00:00:00+10:30" start-time-utc="2026-12-30T13:30:00Z" end-time-utc="2026-12-31T13:30:00Z">
+                <text type="forecast">Cloudy. Winds southwesterly 15 to 25 km/h increasing to 20 to 30 km/h in the middle of the day then turning southerly 15 to 25 km/h in the evening. Overnight temperatures falling to around 9 with daytime temperatures reaching the low to mid 20s.</text>
+            </forecast-period>
+            <forecast-period index="3" start-time-local="2027-01-01T00:00:00+10:30" end-time-local="2027-01-02T00:00:00+10:30" start-time-utc="2026-12-31T13:30:00Z" end-time-utc="2027-01-01T13:30:00Z">
+                <text type="forecast">Partly cloudy. Winds southerly 15 to 25 km/h. Overnight temperatures falling to around 8 with daytime temperatures reaching the mid to high 20s.</text>
+            </forecast-period>
+            <forecast-period index="4" start-time-local="2027-01-02T00:00:00+10:30" end-time-local="2027-01-03T00:00:00+10:30" start-time-utc="2027-01-01T13:30:00Z" end-time-utc="2027-01-02T13:30:00Z">
+                <text type="forecast">Sunny. The chance of morning fog in the west. Winds southerly 15 to 20 km/h becoming light during the morning then becoming south to southwesterly 15 to 25 km/h during the day. Overnight temperatures falling to around 11 with daytime temperatures reaching the low 30s.</text>
+            </forecast-period>
+        </area>
+        <area aac="SA_PT045" description="Renmark" type="location" parent-aac="SA_PW006">
+            <forecast-period index="1" start-time-local="2026-12-30T00:00:00+10:30" end-time-local="2026-12-31T00:00:00+10:30" start-time-utc="2026-12-29T13:30:00Z" end-time-utc="2026-12-30T13:30:00Z">
+                <element type="forecast_icon_code">6</element>
+                <element type="air_temperature_maximum" units="Celsius">25</element>
+                <element type="air_temperature_minimum" units="Celsius">13</element>
+                <text type="precis">Early smoke.</text>
+            </forecast-period>
+            <forecast-period index="2" start-time-local="2026-12-31T00:00:00+10:30" end-time-local="2027-01-01T00:00:00+10:30" start-time-utc="2026-12-30T13:30:00Z" end-time-utc="2026-12-31T13:30:00Z">
+                <element type="forecast_icon_code">3</element>
+                <element type="air_temperature_minimum" units="Celsius">10</element>
+                <element type="air_temperature_maximum" units="Celsius">24</element>
+                <text type="precis">Partly cloudy.</text>
+            </forecast-period>
+            <forecast-period index="3" start-time-local="2027-01-01T00:00:00+10:30" end-time-local="2027-01-02T00:00:00+10:30" start-time-utc="2026-12-31T13:30:00Z" end-time-utc="2027-01-01T13:30:00Z">
+                <element type="forecast_icon_code">3</element>
+                <element type="air_temperature_minimum" units="Celsius">9</element>
+                <element type="air_temperature_maximum" units="Celsius">28</element>
+                <text type="precis">Mostly sunny.</text>
+            </forecast-period>
+            <forecast-period index="4" start-time-local="2027-01-02T00:00:00+10:30" end-time-local="2027-01-03T00:00:00+10:30" start-time-utc="2027-01-01T13:30:00Z" end-time-utc="2027-01-02T13:30:00Z">
+                <element type="forecast_icon_code">1</element>
+                <element type="air_temperature_minimum" units="Celsius">12</element>
+                <element type="air_temperature_maximum" units="Celsius">32</element>
+                <text type="precis">Sunny.</text>
+            </forecast-period>
+        </area>
+        <area aac="SA_PT002" description="Waikerie" type="location" parent-aac="SA_PW006">
+            <forecast-period index="1" start-time-local="2026-12-30T00:00:00+10:30" end-time-local="2026-12-31T00:00:00+10:30" start-time-utc="2026-12-29T13:30:00Z" end-time-utc="2026-12-30T13:30:00Z">
+                <element type="forecast_icon_code">4</element>
+                <element type="air_temperature_maximum" units="Celsius">23</element>
+                <element type="air_temperature_minimum" units="Celsius">11</element>
+                <text type="precis">Cloudy.</text>
+            </forecast-period>
+            <forecast-period index="2" start-time-local="2026-12-31T00:00:00+10:30" end-time-local="2027-01-01T00:00:00+10:30" start-time-utc="2026-12-30T13:30:00Z" end-time-utc="2026-12-31T13:30:00Z">
+                <element type="forecast_icon_code">3</element>
+                <element type="air_temperature_minimum" units="Celsius">8</element>
+                <element type="air_temperature_maximum" units="Celsius">23</element>
+                <text type="precis">Partly cloudy.</text>
+            </forecast-period>
+            <forecast-period index="3" start-time-local="2027-01-01T00:00:00+10:30" end-time-local="2027-01-02T00:00:00+10:30" start-time-utc="2026-12-31T13:30:00Z" end-time-utc="2027-01-01T13:30:00Z">
+                <element type="forecast_icon_code">3</element>
+                <element type="air_temperature_minimum" units="Celsius">7</element>
+                <element type="air_temperature_maximum" units="Celsius">26</element>
+                <text type="precis">Partly cloudy.</text>
+            </forecast-period>
+            <forecast-period index="4" start-time-local="2027-01-02T00:00:00+10:30" end-time-local="2027-01-03T00:00:00+10:30" start-time-utc="2027-01-01T13:30:00Z" end-time-utc="2027-01-02T13:30:00Z">
+                <element type="forecast_icon_code">1</element>
+                <element type="air_temperature_minimum" units="Celsius">10</element>
+                <element type="air_temperature_maximum" units="Celsius">31</element>
+                <text type="precis">Sunny.</text>
+            </forecast-period>
+        </area>
+    </forecast>
+</product>
