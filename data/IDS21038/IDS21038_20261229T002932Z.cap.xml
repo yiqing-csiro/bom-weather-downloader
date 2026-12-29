@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>AusBoM-IDS21038-2026-12-29T00:29:32+00:00</identifier>
+    <sender>CAP.Message@bom.gov.au</sender>
+    <sent>2026-12-29T00:29:32+00:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <scope>Public</scope>
+    <code>urn:oasis:names:tc:emergency:cap:1.2:profile:CAP-AU:1.0</code>
+    <references>CAP.Message@bom.gov.au,AusBoM-IDS21038-2026-12-28T17:59:22+00:00,2026-12-28T17:59:22+00:00</references>
+    <info>
+        <language>en-AU</language>
+        <category>Met</category>
+        <event>Weather</event>
+        <urgency>Unknown</urgency>
+        <severity>Unknown</severity>
+        <certainty>Unknown</certainty>
+        <eventCode>
+            <valueName>https://govshare.gov.au/xmlui/handle/10772/6495</valueName>
+            <value>weather</value>
+        </eventCode>
+        <effective>2026-12-29T00:29:27+00:00</effective>
+        <expires>2026-12-29T06:30:00+00:00</expires>
+        <senderName>Australian Government Bureau of Meteorology</senderName>
+        <headline>Severe Weather Warning for Mid North, Mount Lofty Ranges, Riverland, Murraylands, Upper South East and Lower South East forecast districts</headline>
+        <description>
+          DAMAGING NORTHWEST TO WESTERLY WIND GUSTS of around 90 km/h are possible in the warning area. Winds will turn west to southwesterly following the change and will remain strong and gusty for a few hours before easing.
+          
+          Winds are expected to ease this evening.
+          Locations which may be affected include Mount Gambier, Murray Bridge, Naracoorte, Keith, Lameroo and Meningie.  
+        </description>
+        <instruction>The State Emergency Service advises that people should:
+* Move vehicles under cover or away from trees;
+* Secure or put away loose items around your property.
+* Stay indoors, away from windows, while conditions are severe.
+
+</instruction>
+        <web>http://www.bom.gov.au/australia/warnings</web>
+        <contact>http://www.bom.gov.au/inside/contacts.shtml</contact>
+        <area>
+            <areaDesc>South Australia: Mount Lofty Ranges, Mid North, Riverland, Murraylands, Upper South East and Lower South East</areaDesc>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW008</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW015</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW006</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW007</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW004</value>
+            </geocode>
+            <geocode>
+                <valueName>AMOC-AreaCode</valueName>
+                <value>SA_PW005</value>
+            </geocode>
+        </area>
+    </info>
+</alert>
